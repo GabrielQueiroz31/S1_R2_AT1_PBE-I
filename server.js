@@ -43,10 +43,7 @@ app.get("/hello", (req, res) => {
     });
 });
 
-
-// ====================
 // ROTAS DE TAREFAS
-// ====================
 
 // Lista todas as tarefas
 app.get("/tarefas", (req, res) => {
@@ -109,9 +106,7 @@ app.delete("/tarefas/:id", (req, res, next) => {
 });
 
 
-// ====================
 // ROTAS DE USUÁRIOS
-// ====================
 
 // Lista todos os usuários
 app.get("/usuarios", (req, res) => {
